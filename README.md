@@ -1,16 +1,59 @@
-# React + Vite
+# StudentHub – Student Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+StudentHub is a responsive Student Management System built using React.js. It helps users manage student records through a simple and user-friendly dashboard.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Dashboard with Total, Active and Inactive student counts
+- Add new student records
+- Edit existing student details
+- Delete student records
+- Search students by name, email or ID
+- Filter students by status
+- Automatic Student ID generation
+- Duplicate email validation
+- Data persistence using LocalStorage
+- Export student records as CSV
+- Responsive design for mobile and desktop
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- React Router
+- LocalStorage
+- Vite
 
-## Expanding the Oxlint configuration
+## Live Demo
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+https://resplendent-sable-094ece.netlify.app/
+
+## GitHub Repository
+
+https://github.com/CodeWithSadiya/StudentHub
+
+## How to Run Locally
+
+1. Clone the repository:
+
+   `git clone https://github.com/CodeWithSadiya/StudentHub.git`
+
+2. Open the project folder:
+
+   `cd StudentHub`
+
+3. Install dependencies:
+
+   `npm install`
+
+4. Start the development server:
+
+   `npm run dev`
+
+5. Open the local URL shown in the terminal.
+
+## Author
+
+Developed as a Student Management System project using React.js.
